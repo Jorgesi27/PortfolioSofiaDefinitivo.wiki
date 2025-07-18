@@ -20,7 +20,7 @@ Designed custom layouts to present her projects, including image galleries and d
 
 Ensured accessibility and cross-browser compatibility.
 
-The project demonstrates skills in full-stack development, database integration, and user-centered web design, while highlighting the ability to translate a client’s brand into a digital experience.
+### The project demonstrates skills in full-stack development, database integration, and user-centered web design, while highlighting the ability to translate a client’s brand into a digital experience.
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -48,5 +48,5 @@ Se crearon secciones personalizadas para mostrar sus trabajos, incluyendo galer�
 
 Se garantizó la compatibilidad con distintos navegadores y estándares de accesibilidad.
 
-Este proyecto demuestra habilidades en desarrollo full stack, integración de bases de datos y diseño web centrado en el usuario, además de la capacidad de trasladar una identidad visual al entorno digital.
+### Este proyecto demuestra habilidades en desarrollo full stack, integración de bases de datos y diseño web centrado en el usuario, además de la capacidad de trasladar una identidad visual al entorno digital.
 
